@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="d1"></p>
+<script>
+    function personalDetails(name,age,place,destiny){
+        return("My name is: " + name + "My age is: " + age + "Iam from: " + place +  "My dream place: " + destiny)
+       
+    }
+    
+let personal = personalDetails("navami", 27, "trivandrum", "Switzerland");
+
+document.getElementById("d1").innerHTML = "My personal details: " + personal
+</script>
+</body>
+</html>
