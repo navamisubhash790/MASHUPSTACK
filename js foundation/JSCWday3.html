@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var feedback  = "   I loved the FOOD and service!   ";
+        var trimmed = feedback.trim();
+        console.log(trimmed);
+        var lowercased =trimmed.toLowerCase();
+        console.log(lowercased);
+        var replaced = lowercased.replace("food" , "ambience");
+        console.log(replaced);
+        var position = replaced.indexOf("service");
+        console.log(position);
+        var words = replaced.split( " ")
+        console.log(words);
+        console.log(feedback);
+    </script>
+</body>
+</html>
