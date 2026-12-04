@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+     
+var mysteryLevel = Math.floor(Math.random() * 50) + 1;
+
+
+var userScoreString = "45";
+var userScore = Number(userScoreString);
+
+
+var difference = Math.abs(mysteryLevel - userScore);
+
+var rootScore = Math.sqrt(userScore);
+
+
+var piValue = Math.PI;
+
+
+var implicitResult = "20" * 5;
+
+
+var highest = Math.max(10, 20, mysteryLevel);
+var lowest = Math.min(10, 20, mysteryLevel);
+
+console.log("Mystery level:", mysteryLevel);
+console.log("User score:", userScore);
+console.log("Absolute difference:", difference);
+console.log("Square root of score:", rootScore);
+console.log("Pi:", piValue);
+console.log("Implicit conversion result:", implicitResult);
+console.log("Highest:", highest);
+console.log("Lowest:", lowest);
+</script>
+</body>
+</html>
