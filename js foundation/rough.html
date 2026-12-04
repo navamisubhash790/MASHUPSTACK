@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="inp1"><br>
+    <input type="text" name="" id="inp2"><br>
+    <button onclick="sum()">Click</button>
+    <p id="rslt"></p>
+
+    <script>
+        function sum(){
+
+            let num1 = parseInt( document.getElementById("inp1").value)
+            let num2 =  parseInt( document.getElementById("inp2").value)
+
+            let result = num1+num2;
+
+            document.getElementById("rslt").innerHTML = result
+
+
+
+
+        }
+    </script>
+</body>
+</html>
