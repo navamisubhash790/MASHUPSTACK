@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <button  onclick = "contentChange()">Change content</button>
+     <p id="button 1" >This content need to be changed into a paragraph"Hello everyone"</p>
+    <script>
+     function contentChange(){
+     document.getElementById("button 1").innerHTML = "Hello! Good evening everyone.Hope everyone is good today.Today i want to share with you a day that stands out in my memory-an experience that taught me valuable lessons and shaped who iam today";
+        }
+    </script>
+    <button onclick = "linkChange()">Change link</button><br><br>
+    <a id="button 2" href="https://earth.google.com/web">Open google earth</a>
+    <script>
+    function linkChange(){
+     document.getElementById("button 2").href = "https://duck.ai/"
+     document.getElementById("button 2").innerHTML = "Open duck.ai"
+    }
+    </script>
+    <br><br>
+
+    <button onclick="changeColor()">Change color</button>
+    <p id="button 3">This paragraph colour should be changed to red when the button is clicked.</p>
+    <script>
+    function changeColor(){
+    document.getElementById("button 3").style.color = "red";
+        }
+    </script>
+    </body>
+    </html>

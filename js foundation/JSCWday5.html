@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Item Return Page</title>
+</head>
+<body>
+
+    <h2>Online Store - Return Page</h2>
+
+    <p id="result"></p>
+
+    <button onclick="checkReturn()">Check Return</button>
+
+    <script>
+
+        
+        var order = {
+            itemName: "Shoes",
+            isDelivered: true,
+            daysSinceDelivery: 5
+        };
+
+        function checkReturn() {
+
+        
+            var message = (order.isDelivered === true && order.daysSinceDelivery <= 7)
+                ? "Eligible for Return"
+                : "Return Period Expired";
+
+            document.getElementById("result").innerHTML = message;
+
+            
+            console.log("itemName exists:", "itemName" in order);
+
+        
+            delete order.daysSinceDelivery;
+
+            console.log(order);
+        }
+
+    </script>
+
+</body>
+</html>

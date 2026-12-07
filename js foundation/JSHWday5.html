@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profile</title>
+</head>
+<body>
+
+    <h2>User Profile</h2>
+
+    <p id="result"></p>
+
+    <button onclick="checkAccess()">Check Access</button>
+
+    <script>
+
+        
+        var user = {
+            name: "Navami",
+            age: 25,
+            isAdmin: true
+        };
+
+        function checkAccess() {
+
+        
+            var message = (user.age >= 18 && user.isAdmin === true)
+                ? "Access Granted"
+                : "Access Denied";
+
+            
+            document.getElementById("result").innerHTML = message;
+
+            
+            console.log("Age property exists:", "age" in user);
+
+    
+            delete user.age;
+
+            console.log("Updated user object:", user);
+        }
+
+    </script>
+
+</body>
+</html>
