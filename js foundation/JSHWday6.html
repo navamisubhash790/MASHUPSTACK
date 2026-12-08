@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const students = [
+  { name: "Asha", score: 85 },
+  { name: "Ravi", score: 42 },
+  { name: "Meena", score: 95 },
+  { name: "Karan", score: 58 },
+  { name: "Divya", score: 72 },
+];
+
+
+const allNames = students.map(s => s.name);
+console.log(allNames);
+const above60 = students
+  .filter(s => s.score > 60)
+  .map(s => s.name);
+console.log(above60);
+const totalScore = students.reduce((sum, s) => sum + s.score, 0);
+console.log(totalScore);
+const allPassed = students.every(s => s.score > 35);
+console.log(allPassed);
+const hasTopper = students.some(s => s.score > 90);
+console.log(hasTopper);
+const ranked = [...students].sort((a, b) => b.score - a.score);
+ranked.forEach(s => console.log(`${s.name}: ${s.score}`));
+
+    </script>
+</body>
+</html>
