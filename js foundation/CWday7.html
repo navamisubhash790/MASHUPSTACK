@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+
+const friend = {
+    name: "John",
+    birthDate: "1999-07-05"
+};
+
+
+function getBirthdayDetails(friend) {
+
+    
+    let date = new Date(friend.birthDate);
+
+    
+    let year = date.getFullYear();
+    let month = date.toLocaleString("en-US", { month: "long", timeZone: "UTC" });
+    let day = date.getUTCDate();
+
+    
+    let today = new Date();
+
+    let age = today.getFullYear() - year;
+
+    
+    let birthdayThisYear = new Date(
+        today.getFullYear(),
+        date.getUTCMonth(),
+        day
+    );
+
+    if (today < birthdayThisYear) {
+        age--;
+    }
+
+    
+console.log(`${friend.name} was born on ${day} ${month}, ${year} and is ${age} years old.`);
+}
+getBirthdayDetails(friend);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+
+let input = prompt("Enter a past date (YYYY-MM-DD):");
+
+let date = new Date(input + "T00:00:00");
+let year = date.getFullYear();
+let month = date.toLocaleString("en-US", {
+    month: "long"
+});
+let day = date.getDate();
+let today = new Date();
+let years = today.getFullYear() - year;
+let anniversary = new Date(
+    today.getFullYear(),
+    date.getMonth(),
+    date.getDate()
+);
+if (today < anniversary) {
+    years--;
+}
+let oneYearLater = new Date(
+    year + 1,
+    date.getMonth(),
+    day
+);
+let message;
+if (today >= oneYearLater) {
+    message = "It has been more than a year since that date.";
+} else {
+    message = "It has been less than a year since that date.";
+}
+console.log("Year:", year);
+console.log("Month:", month);
+console.log("Day:", day);
+console.log("Full years passed:", years);
+console.log(message);
+
+    </script>
+</body>
+</html>

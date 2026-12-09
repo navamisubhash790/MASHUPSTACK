@@ -5,25 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<body>
-    <input type="text" name="" id="inp1"><br>
-    <input type="text" name="" id="inp2"><br>
-    <button onclick="sum()">Click</button>
+<body id="s">
+    <input type="text" name="" id="inp1" onblur="hii()" onfocus="hello()" oninput="sample()"><br>
+
+    <button id="btn">click</button>
     <p id="rslt"></p>
 
     <script>
-        function sum(){
+        function sample(){
 
-            let num1 = parseInt( document.getElementById("inp1").value)
-            let num2 =  parseInt( document.getElementById("inp2").value)
+            let num1 = document.getElementById("inp1").value
+            document.getElementById("rslt").innerHTML = num1
 
-            let result = num1+num2;
+        }
 
-            document.getElementById("rslt").innerHTML = result
+        function hello(){
+            console.log("helloooo");     
+        }
+
+        function hii(){
+            console.log("ouuuuttttt");
+            
+        }
+        let btn = document.getElementById('btn')
+        btn.addEventListener('click', hello)
 
 
-
-
+        window.addEventListener('load', temp)
+        function temp(){
+            console.log("welcome");
+    
         }
     </script>
 </body>
