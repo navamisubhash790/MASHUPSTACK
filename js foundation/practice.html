@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*reverse an array*/
+        let arr = [2,5,8,3];
+        let first = 0;
+        let last = arr.length - 1;
+        while(first < last){
+            let cont = arr[first];
+            arr[first] = arr[last];
+            arr[last] = cont;
+
+            first++;
+            last--;
+            
+        }
+        console.log(arr);
+
+        /*palindrome*/
+        let pal ="malayalam";
+        let rev = "";
+        let i = pal.length - 1;
+        while (i >= 0){
+            rev = rev + pal[i];
+            i--;
+
+        }
+        if(rev == pal){
+            console.log("is palindrome");
+        }
+            else{
+console.log("not palindrome")
+            }
+
+           let paln ="malayalis";
+        let reve = "";
+        let j = paln.length - 1;
+        while (j >= 0){
+            reve = reve + paln[j];
+            j--;
+
+        }
+        if(reve == paln){
+            console.log("is palindrome");
+        }
+            else{
+console.log("not palindrome")
+            }  
+        
+    </script>
+</body>
+</html>
