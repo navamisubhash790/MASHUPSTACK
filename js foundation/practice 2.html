@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type = "text" name ="email" id = "email" placeholder = "navami99@gmail.com">
+    <button onclick = "verifyEmail()">Verify</button>
+    <p id ="demo"></p>
+    <script>
+      let email = document.getElementById("email");
+      let result =document.getElementById("demo");
+      let pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      function verifyEmail(){
+      if(pattern.test(email.value)){
+        result.innerHTML ="valid email";
+        result.style.color = "green";
+      }
+      else {
+        result.innerHTML = "invalid email";
+        result.style.color = "red";
+      }
+     
+    }
+       
+        
+    </script>
+</body>
+</html>
