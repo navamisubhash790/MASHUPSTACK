@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let jsonData = `{
+    "name": "Rahul",
+    "email": "rahul@gmail.com",
+    "message": "Hello, I need some information."
+}`;
+
+const receiveMessage = (data) => {
+    try {
+        
+        let user = JSON.parse(data);
+
+        
+        console.log("Message received from " + user.name);
+
+    } catch (error) {
+        console.log("Error: Invalid JSON data!");
+    }
+};
+
+
+receiveMessage(jsonData);
+</script>
+
+</body>
+</html>
