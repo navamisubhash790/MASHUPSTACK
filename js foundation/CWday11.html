@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Book{
+            constructor(title,author,price){
+               this.booktitle = title;
+               this.bookauthor = author;
+               this.bookprice = price;
+               } 
+            get gettitle(){
+                return this.booktitle
+               } 
+               get getauthor(){
+                return this.bookauthor
+               }
+               set setprice(newprice){
+                if(newprice == Number && newprice > 0){
+                   this.bookprice == newprice;
+                }
+                else{
+                    console.log("invalid price")
+                }
+               }
+            }
+            let mybook = new Book("THE JUNGLE BOOK", "JK ROWLING", "400")
+            mybook.setprice = 400;
+            mybook.setprice = -200;
+            console.log("Title: " + mybook.gettitle);
+            console.log("Author: " + mybook.getauthor);
+            console.log("Price: " + mybook.bookprice);
+
+    </script>
+</body>
+</html>

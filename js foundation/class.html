@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h2>javascript class inheritance</h2> 
+   <p id="demo"></p>
+   <p id ="demo1"></p>
+   <script>
+    class Flower {
+        constructor(name){
+          this.flowername = name;  
+        }
+        present(){
+            return 'The flower is ' + this.flowername;
+        }
+    }
+    class color extends Flower{
+        constructor(name,color) {
+            super(name);
+            this.color = color;
+        }
+        show(){
+            return this.present() +', it\'s color is ' + this.color + '.';
+        } 
+        }
+       myflower = new color("Lotus","pink");
+       document.getElementById("demo").innerHTML = myflower.show();
+    
+   </script>
+
+    
+   </script>
+</body>
+</html>
