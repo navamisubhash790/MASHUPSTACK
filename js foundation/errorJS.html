@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>input number between 3 and 20</p>
+    <input type="text" id ="demo">
+    <button onclick = "myFunction()">click</button>
+    <p id = "demo1"></p>
+   <script>
+    function myFunction(){
+    var message,x;
+    message = document.getElementById("demo1")
+    message.innerhtml = "";
+    x = document.getElementById("demo")
+    try{
+        if(x== "")throw "empty";
+        if(NaN(x)) throw "not a number";
+        x = Number(x);
+        if (x<3) throw "too low";
+        if(x>20) throw "too big"
+    }
+    catch(err){
+        message.innerHTML = "input is " + err;
+    }
+}
+   </script>
+
+   <p id = "demo5"></p>
+   <script>
+    var num = 1;
+    try{
+       num.toPrecision(140)
+    }
+    catch(err){
+        document.getElementById("demo5").innerhtml = err.name
+
+    }
+   </script>
+    
+</body>
+</html>
