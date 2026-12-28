@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+   <p id="para" ondblclick = "texttoinput()">hello world</p>
+   
+    <input type="text" name = "txt" id ="inp" onblur = "inputtotext()" >
+    <script>
+        document.getElementById("inp").style.display="none";
+   function texttoinput(){
+    let value = document.getElementById("para").innerHTML
+   
+    document.getElementById("para").style.display ="none"; 
+    document.getElementById("inp").style.display ="inline"
+    document.getElementById("inp").value = value
+    document.getElementById("inp").focus()
+   }
+    function inputtotext(){
+        let doc = document.getElementById("inp").value
+        document.getElementById("inp").style.display = "none"
+        document.getElementById("para").style.display = "inline"
+        document.getElementById("para").innerHTML = doc
+        
+    }
+    </script>
+</body>
+</html>

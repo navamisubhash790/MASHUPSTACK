@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3 id="clr">The bg colour should change</h3>
+
+<button ondblclick="changeColor()">Double Click</button>
+
+<script>
+function changeColor() {
+
+    var heading = document.getElementById("clr");
+
+    if (heading.style.color == "white") {
+        heading.style.color = "black";
+        heading.style.backgroundColor = "white";
+    }
+    else {
+        heading.style.color = "white";
+        heading.style.backgroundColor = "black";
+    }
+
+}
+</script>
+
+</body>
+</html>

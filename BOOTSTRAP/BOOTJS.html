@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+</head>
+<style>
+    button{
+        background-color:aquamarine;
+    }
+    input[type="text"]{background-color: azure;}
+</style>
+<body>
+    <form class = "container bg-primary">
+        <h4 class="display-4">Student Result</h4>
+        <input type="text" id="sname" placeholder="Enter your name"><br><br>
+        <input type="number" id="m1" placeholder="Enter English marks"><br><br>
+        <input type="number" id="m2" placeholder="Enter maths marks"><br><br>
+        <input type="number" id="m3" placeholder="Enter Science marks"><br><br>
+        <input type="number" id="m4" placeholder="Enter CS marks"><br><br>
+        <button type="button" onclick="Calculate()">Calculate</button>
+        <button type="reset">reset</button>
+        <p id="result"></p>
+        <p id="f"></p>
+        <p id="p"></p>
+
+
+    </form>
+    <script>
+        function Calculate(){
+            let name = document.getElementById("sname").value;
+            let a = Number( document.getElementById("m1").value);
+            let b = Number(document.getElementById("m2").value);
+            let c = Number(document.getElementById("m3").value);
+            let d = Number(document.getElementById("m4").value);
+            let total = a + b + c + d;
+            let percentage = (total/400)*100;
+            document.getElementById("result").innerHTML = "Name: " + name + "<br>" + "Total: " + total + "<br>" + "Percentage: " + percentage + "<br>"
+            if(a < 40 || b < 40 || c < 40 || d < 40){
+                document.getElementById("f").innerHTML = "fail";
+                document.getElementById("p").innerHTML = "";}
+                else{
+                document.getElementById("p").innerHTML = "pass";
+                 document.getElementById("f").innerHTML = "";
+                }
+            }
+        
+    </script>
+    
+</body>
+</html>

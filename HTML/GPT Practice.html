@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <h1>STUDENT LOGIN</h1>
+    <form class = "container bg-info align-items-center mx-auto justify-content-center">
+       <h3>Login Form</h3>
+
+       <label for="fname">Name:</label> 
+       <input class="px-2 py-2" type="text" id="fname" name="fname"><br><br>
+
+       <label for="age">Age: </label>
+       <input class="px-2 py-2" type="number" id="age" name="age"><br><br>
+
+       <label for="email">Email:</label>
+       <input class="px-2 py-2" type="email" id="email" name="emailid"><br><br>
+
+       <label for="gender">choose gender</label>
+       <select name="gender" id="gender">
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+       </select>
+       <div class="dropdown"> 
+        <button type="button" class="btn btn-light dropdown-toggle" data-toggle="dropdown">Course field</button>
+        <div class="dropdown-menu">
+            <a class="dropdown-item" href="#">Html</a>
+            <a class="dropdown-item" href="#">CSS</a>
+            <a class="dropdown-item" href="#">Bootstrap</a>
+            <a class="dropdown-item" href="#">JavaScript</a>
+            <a class="dropdown-item" href="#">Python</a>
+        </div>
+       </div><br>
+
+        <button class="justify-content-center px-4 ml-5" type="submit">Submit</button>
+
+    </form>
+</body>
+</html>
